@@ -1,5 +1,6 @@
 import './checkout-header.css';
 import './checkout.css';
+ import { Header } from '../components/header';
 
 
 export function Checkoutpage () {
@@ -8,7 +9,7 @@ export function Checkoutpage () {
 
            <title>Checkout</title>
 
-
+             < Header/>
 
             <div className="checkout-header">
             <div className="header-content">
