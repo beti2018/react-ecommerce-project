@@ -8,10 +8,10 @@ import './App.css';
 function App() {
   return (
     <Routes>
-      <Route index element={<Homepage />} />
-      <Route path="checkout" element={<Checkoutpage />} />
-      <Route path="orders" element={<Orderspage />} />
-      <Route path="tracking" element={<Tracking />} />
+      <Route path="/" element={<Homepage />} />
+      <Route path="/checkout" element={<Checkoutpage />} />
+      <Route path="/orders" element={<Orderspage />} />
+      <Route path="/tracking" element={<Tracking />} />
     </Routes>
   );
 }

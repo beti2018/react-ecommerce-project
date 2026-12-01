@@ -1,5 +1,7 @@
+import { Link } from 'react-router';
 import { Header } from '../components/header';
-import './orders.css';                
+import './orders.css';     
+           
 
 export function Orderspage(){
     return(
@@ -55,12 +57,12 @@ export function Orderspage(){
                     </div>
 
                     <div className="product-actions">
-                    <a href="/tracking">
+                       <Link to="/tracking">
                         <button className="track-package-button button-secondary">
-                        Track package
+                            Track package
                         </button>
-                    </a>
-                    </div>
+                    </Link>
+                   </div>
 
                     <div className="product-image-container">
                     <img src="images/products/adults-plain-cotton-tshirt-2-pack-teal.jpg" />
